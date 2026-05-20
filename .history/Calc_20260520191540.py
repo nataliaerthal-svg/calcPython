@@ -1,0 +1,30 @@
+while True:
+    print("\n===== Calculadora =====")
+    print("1 - Soma")
+    print("2 - Subtração")
+    print("3 - Divisão")
+    print("4 - Multiplicação")
+    print("5 - Exponenciação")
+    print("0 - Sair")
+    
+    opcao = int(input("Escolha a operação desejada: "))
+    
+    if opcao == 0:
+        print("Saindo da calculadora... Até mais!")
+        break
+        
+    # Validando se a opção é válida antes de pedir os números
+    if opcao not in [1, 2, 3, 4, 5]:
+        print("Opção inválida! Tente novamente.")
+        continue
+
+    num1 = float(input("Digite o primeiro número: "))
+    num2 = float(input("Digite o segundo número: "))
+
+    # Processando as operações
+    if opcao == 1:
+        resultado = soma(num1, num2)
+        print(f"Resultado: {num1} + {num2} = {resultado}")
+    elif opcao == 2:
+        resultado = subtracao(num1, num2)
+        print(f"Resultado: {num1} - {num2} = {resultado}")
